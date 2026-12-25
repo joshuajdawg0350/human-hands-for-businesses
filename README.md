@@ -1,14 +1,16 @@
 # Human Hands — For Businesses
 
-Need a real person on site in Springfield, MO — a check, a pickup, a delivery, an in-person visit? Human Hands matches your task with a local worker, with photo proof on jobs.
+Need photos of a rental before the next tenant moves in? A pickup across town? Post a task in the Springfield, Missouri metro and tell the worker what to photograph. You review the proof before payment.
 
-- Workers set their own price and keep 100% of it, plus 100% of tips
-- Posters pay their price + 15% — that's the whole cost
-- 12 founding workers signed up. First paid job completed end to end
-- Signing up is one simple tap — Sign in with Google
+The poster sets the job price and pays a **20% platform fee** on top. The worker keeps **100% of the posted price and 100% of tips**.
 
-Post a job: https://jdawgsindustries.com/human-hands/board.html
-Work as a Hand: https://jdawgsindustries.com/human-hands/work.html
+For a $40 job, the poster pays $48 before any tip. The worker receives $40 plus any tip.
+
+On December 25, 2026, the [signup page](https://humanhands.digital/work.html) showed **26 of 100 founding spots filled** and **74 open**.
+
+[Springfield business offer and eligibility](https://humanhands.digital/for-businesses.html)
+
+[Post a job](https://humanhands.digital/board.html) · [Work as a Hand](https://humanhands.digital/work.html) · [Pricing](https://humanhands.digital/pricing.html)
 
 **No fancy logos. Just quality products.**
 
